@@ -2,7 +2,7 @@
 
 **This modpack aims to deliver a vanilla-friendly experience, it adds some stuff such as:**
 
-- Access your backpack with <kbd>TAB</kbd> or <kbd>B</kbd> instead of dropping in
+- Access your backpack with <kbd>TAB</kbd> or <kbd>B</kbd> keybinds or by using <kbd>LMB</kbd> when holding it, instead of dropping in
 - Carry other scouts on your back even if they haven’t passed out
 - Dead scouts can now use pings
 - Enhanced HUD features:
@@ -11,11 +11,8 @@
   - Real-time ascension run timer
   - See nearby scouts stamina bars when within 20 meters
   - Expanded scout customization: more color presets and custom RGB sliders for more customization
-- Improved rope physics: swing, build momentum, and jump-off ropes
 - Uncapped player limit, up to 12 players
-- Push other scouts using <kbd>F</kbd>, teamwork or mischief?
 - Trigger ragdoll mode on demand with the <kbd>X</kbd> keybind
-- Zoom in and out with <kbd>C</kbd> and <kbd>Mouse Wheel Up</kbd>/<kbd>mouse Wheel Down</kbd>
 - ...and much more to discover!
 
 
